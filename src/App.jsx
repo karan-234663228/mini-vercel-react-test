@@ -16,9 +16,9 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>Mini Vercel Auto Deploy Test</h1>
           <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
+            This update tests automatic deployment through Mini Vercel.
           </p>
         </div>
         <button
@@ -120,3 +120,4 @@ function App() {
 }
 
 export default App
+
